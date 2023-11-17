@@ -1,7 +1,7 @@
-El Girosensor es un sensor digital que detecta el movimiento de rotación en un eje simple. Si rota el Girosensor en la dirección que indican las flechas que se encuentran en la caja del sensor, este puede detectar la razón de rotación en grados por segundo. (El sensor puede medir una razón de giro máxima de 440 grados por segundo.) Entonces, puede utilizar la razón de rotación para detectar, por ejemplo, si gira una parte del robot o si el robot se cae.
-Además, el Girosensor registra el ángulo de rotación total en grados. Puede utilizar este ángulo de rotación para detectar, por ejemplo, cuánto ha girado su robot. Esta función le permite programar giros (sobre el eje que está midiendo el Girosensor) con una exactitud de +/- 3 grados en un giro de 90 grados.
-Nota: El sensor debe estar totalmente quieto mientras se conecta al Bloque EV3. Si el Girosensor está conectado a un robot, el robot debe mantenerse quieto en su posición inicial mientras se conecta al Bloque EV3.
-El Girosensor es un sensor digital que detecta el movimiento de rotación en un eje simple. Si rota el Girosensor en la dirección que indican las flechas que se encuentran en la caja del sensor, este puede detectar la razón de rotación en grados por segundo.
+El Giroscopio es un sensor digital que detecta el movimiento de rotación en un eje simple. Si rota el Giroscopio en la dirección que indican las flechas que se encuentran en la caja del sensor, este puede detectar la razón de rotación en grados por segundo. (El sensor puede medir una razón de giro máxima de 440 grados por segundo.) Entonces, puede utilizar la razón de rotación para detectar, por ejemplo, si gira una parte del robot o si el robot se cae.
+Además, el Giroscopio registra el ángulo de rotación total en grados. Puede utilizar este ángulo de rotación para detectar, por ejemplo, cuánto ha girado su robot. Esta función le permite programar giros (sobre el eje que está midiendo el Giroscopio) con una exactitud de +/- 3 grados en un giro de 90 grados.
+Nota: El sensor debe estar totalmente quieto mientras se conecta al Bloque EV3. Si el Giroscopio está conectado a un robot, el robot debe mantenerse quieto en su posición inicial mientras se conecta al Bloque EV3.
+El Giroscopio es un sensor digital que detecta el movimiento de rotación en un eje simple. Si rota el Giroscopio en la dirección que indican las flechas que se encuentran en la caja del sensor, este puede detectar la razón de rotación en grados por segundo.
 ¿Cómo funciona el sensor giroscopio?
 Los sensores giroscopios son dispositivos que detectan la velocidad angular, el cambio en el ángulo rotacional por unidad de tiempo. La velocidad angular generalmente se expresa en grados sobre segundos.
 Precio en amazon: aprox 67 dolares.
@@ -11,7 +11,7 @@ Selector de puerto
  Selector del modo
  Entradas
  Salidas
-Use el Selector de puerto en la parte superior del bloque para asegurarse de que el número del puerto del sensor (1, 2, 3 o 4) coincida con el puerto en el Bloque EV3 al cual está conectado el Girosensor.
+Use el Selector de puerto en la parte superior del bloque para asegurarse de que el número del puerto del sensor (1, 2, 3 o 4) coincida con el puerto en el Bloque EV3 al cual está conectado el Giroscopio.
 Use el Selector del modo para seleccionar el modo para el bloque. Las entradas y salidas disponibles cambiarán según el modo.
 MODOS
 Medida: Ángulo
